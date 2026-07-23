@@ -1,0 +1,16 @@
+{
+  "name": "edubot-backend",
+  "version": "1.0.0",
+  "description": "Express backend server for EduBot AI Assistant",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "mysql2": "^3.9.7"
+  }
+}
